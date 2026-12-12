@@ -36,7 +36,9 @@ const Work = () => {
             <div className="h-[1px] w-12 bg-primary/50 mx-auto mt-4"></div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto w-full">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto w-full">
+            <PortfolioItem videoSrc="https://www.youtube.com/embed/6Z6fTLfek-Q?rel=0" />
+
             <PortfolioItem videoSrc="https://www.youtube.com/embed/nQx1rrC1yMI?rel=0" />
 
             <PortfolioItem videoSrc="https://www.youtube.com/embed/L8EPqXjf7hM?rel=0" />

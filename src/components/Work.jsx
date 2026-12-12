@@ -10,19 +10,19 @@ const categories = [
 
 const shortFormVideos = [
   {
-    videoId: "6Z6fTLfek-Q",
-    title: "High-Retention Short Edit",
-    tags: ["Visual Hooks", "Dynamic Captions", "SFX"],
-  },
-  {
-    videoId: "nQx1rrC1yMI",
-    title: "Fast-Paced Creator Short",
-    tags: ["Motion Rhythm", "Pacing", "Retention"],
-  },
-  {
     videoId: "L8EPqXjf7hM",
     title: "Storytelling Reels & Shorts",
     tags: ["Sound Design", "Clean Cuts", "Flow"],
+  },
+  {
+    videoId: "6Z6fTLfek-Q",
+    title: "Minimalist Informative & News Edit",
+    tags: ["Clean Pacing", "Image B-Roll", "Simple Captions"],
+  },
+  {
+    videoId: "nQx1rrC1yMI",
+    title: "Full Motion Graphics Short",
+    tags: ["Motion Graphics", "Visual Design", "Pacing"],
   },
 ];
 
